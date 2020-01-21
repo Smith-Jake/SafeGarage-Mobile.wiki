@@ -1,1 +1,1 @@
-![Firmware Flowchart](Diagrams/Firmware%20Main%20Loop-Detail.png)
+![Firmware Flowchart](https://github.com/Smith-Jake/SafeGarage-Mobile/blob/master/Diagrams/Firmware%20Main%20Loop-Detail.png)
