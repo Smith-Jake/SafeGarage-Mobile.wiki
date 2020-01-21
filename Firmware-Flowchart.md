@@ -1,0 +1,1 @@
+![Firmware Flowchart](Diagrams/Firmware%20Main%20Loop-Detail.png)
