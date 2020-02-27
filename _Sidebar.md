@@ -2,9 +2,9 @@
 # Services
 <details><summary>Firebase</summary><p>
 * [Alarm](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/Alarm)
-* 
-* 
-* 
+* [AlarmCleared](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/AlarmCleared)
+* [CloseFailed](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/CloseFailed)
+* [DoorOpen](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/DoorOpen)
 </p></details>
 
 <details><summary>REST API</summary><p>
