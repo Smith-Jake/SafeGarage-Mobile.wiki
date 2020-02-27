@@ -1,7 +1,7 @@
 [Home](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki)
 # Services
 <details><summary>Firebase</summary><p>
-* [Alarm](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/Alarm)
+* <a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/Alarm">Alarm</a>
 * [AlarmCleared](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/AlarmCleared)
 * [CloseFailed](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/CloseFailed)
 * [DoorOpen](https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/DoorOpen)
