@@ -1,7 +1,6 @@
-# GetStatus
-## Parameters
+# Parameters
 * security_key:string
-## Return Values
+# Return Values
 * co:bool
 * smoke:bool
 * close_time:string format[HH:mm]
