@@ -2,7 +2,7 @@
 # Services
 <details><summary>Firebase</summary><p>
 <ul>
-  <li><a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/Alarm">Alarm</a></li>
+  <li><a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/Alarm>Alarm</a></li>
   <li><a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/AlarmCleared>AlarmCleared</a></li>
   <li><a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/CloseFailed>CloseFailed</a></li>
   <li><a href=https://github.com/Smith-Jake/SafeGarage-Mobile/wiki/DoorOpen>DoorOpen</a></li>
